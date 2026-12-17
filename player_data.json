@@ -1,0 +1,46 @@
+{
+    "Yellow": {
+        "games_played": 6,
+        "games_won": 1,
+        "total_score": 2400,
+        "highest_score": 1090,
+        "highest_level": 2,
+        "total_hits_dealt": 31,
+        "total_hits_taken": 53,
+        "total_time_played": 127.40299999999999,
+        "last_played": "2025-10-01T11:44:03.296134"
+    },
+    "Red": {
+        "games_played": 6,
+        "games_won": 5,
+        "total_score": 5720,
+        "highest_score": 1180,
+        "highest_level": 2,
+        "total_hits_dealt": 53,
+        "total_hits_taken": 31,
+        "total_time_played": 127.40299999999999,
+        "last_played": "2025-10-01T11:44:03.310709"
+    },
+    "saniya": {
+        "games_played": 2,
+        "games_won": 2,
+        "total_score": 2580,
+        "highest_score": 1440,
+        "highest_level": 5,
+        "total_hits_dealt": 20,
+        "total_hits_taken": 10,
+        "total_time_played": 49.274,
+        "last_played": "2026-03-24T08:00:45.621507"
+    },
+    "ayesha": {
+        "games_played": 2,
+        "games_won": 0,
+        "total_score": 980,
+        "highest_score": 820,
+        "highest_level": 5,
+        "total_hits_dealt": 10,
+        "total_hits_taken": 20,
+        "total_time_played": 49.274,
+        "last_played": "2026-03-24T08:00:45.636999"
+    }
+}
